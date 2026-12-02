@@ -27,20 +27,33 @@ void small_factorial() {
     (void)result;
 }
 
+void integer_power() {
+    int base = 2, exp = 8;
+    int power = 1;
+    for (int i = 0; i < exp; ++i) power *= base;
+    (void)power;
+}
+
+void absolute_diff() {
+    int a = 41, b = 90;
+    int diff = (a > b) ? (a - b) : (b - a);
+    (void)diff;
+}
+
 extern "C" int gentle_canyon();
-extern "C" void eager_ripple();
-extern "C" void misty_harbor();
-extern "C" void mellow_bridge();
-extern "C" void vivid_spruce();
+extern "C" void cobalt_vale();
+extern "C" void swift_spruce();
+extern "C" void cedar_grove();
 
 int main() {
     balanced_sum();
     reverse_text();
     half_value();
     small_factorial();
-    eager_ripple();
-    misty_harbor();
-    mellow_bridge();
-    vivid_spruce();
+    integer_power();
+    absolute_diff();
+    cobalt_vale();
+    swift_spruce();
+    cedar_grove();
     return gentle_canyon();
 }
