@@ -1,13 +1,6 @@
 #include <string>
 #include <vector>
 
-void balanced_sum() {
-    int left = 1 + 2 + 3;
-    int right = 4 + 2;
-    bool balanced = (left == right);
-    (void)balanced;
-}
-
 void reverse_text() {
     std::string text = "signal";
     std::string rev;
@@ -19,12 +12,6 @@ void half_value() {
     int x = 85;
     int half = x / 2;
     (void)half;
-}
-
-void small_factorial() {
-    int result = 1;
-    for (int i = 1; i <= 6; ++i) result *= i;
-    (void)result;
 }
 
 void integer_power() {
@@ -41,19 +28,15 @@ void absolute_diff() {
 }
 
 extern "C" int gentle_canyon();
-extern "C" void cobalt_vale();
-extern "C" void swift_spruce();
-extern "C" void cedar_grove();
+extern "C" void prime_beacon();
+extern "C" void still_quartz();
 
 int main() {
-    balanced_sum();
     reverse_text();
     half_value();
-    small_factorial();
     integer_power();
     absolute_diff();
-    cobalt_vale();
-    swift_spruce();
-    cedar_grove();
+    prime_beacon();
+    still_quartz();
     return gentle_canyon();
 }
