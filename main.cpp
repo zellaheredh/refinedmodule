@@ -27,16 +27,33 @@ void absolute_diff() {
     (void)diff;
 }
 
+void balanced_sum() {
+    int left = 1 + 2 + 3;
+    int right = 4 + 2;
+    bool balanced = (left == right);
+    (void)balanced;
+}
+
+void small_factorial() {
+    int result = 1;
+    for (int i = 1; i <= 6; ++i) result *= i;
+    (void)result;
+}
+
 extern "C" int gentle_canyon();
-extern "C" void prime_beacon();
-extern "C" void still_quartz();
+extern "C" void misty_hollow();
+extern "C" void cedar_delta();
+extern "C" void misty_haven();
 
 int main() {
     reverse_text();
     half_value();
     integer_power();
     absolute_diff();
-    prime_beacon();
-    still_quartz();
+    balanced_sum();
+    small_factorial();
+    misty_hollow();
+    cedar_delta();
+    misty_haven();
     return gentle_canyon();
 }
